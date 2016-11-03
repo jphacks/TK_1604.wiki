@@ -13,5 +13,5 @@
 - 特になし
 
 ### Devpost
-- [ ]  製品概要をデフォルトの[README.mdのフォーマット]https://github.com/jphacks/TK_1604/blob/master/README.md)に従った項目に書き換え、更新をしてください:muscle:
+- [ ]  製品概要をデフォルトの[README.mdのフォーマット](https://github.com/jphacks/TK_1604/blob/master/README.md)に従った項目に書き換え、更新をしてください:muscle:
 - [ ] デモ動画を追加してみましょう！！:muscle:
